@@ -8,10 +8,10 @@ export const site = {
 } as const;
 
 export const versions = {
-  release: "6.6.1",
-  releaseDate: "2026-11-29",
-  releaseDateLong: "29 November 2026",
-  documentation: "6.6.1",
+  release: "6.6.2",
+  releaseDate: "2026-12-05",
+  releaseDateLong: "5 December 2026",
+  documentation: "6.6.2",
 } as const;
 
 export const navigation = [
